@@ -1,0 +1,20 @@
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.mex*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large data / results
+*.mat
+*.odb
+*.out
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
